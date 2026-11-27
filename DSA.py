@@ -614,3 +614,27 @@ if total == n:
 else:
     print("Not Armstrong")
 
+# Write a program that uses bubble sort to sort integers in a 2-dimensional array. The program should first flatten the 2D array, sort the elements, and then rearrange them back into a 2D array.
+
+n, m = map(int, input().split())
+
+arr = []
+
+for i in range(n):
+    arr.extend(map(int, input().split()))
+
+# Bubble Sort
+for i in range(len(arr)):
+    for j in range(len(arr) - i - 1):
+        if arr[j] > arr[j + 1]:
+            arr[j], arr[j + 1] = arr[j + 1], arr[j]
+
+# Rearrange into 2D array and print
+k = 0
+
+for i in range(n):
+    for j in range(m):
+        print(arr[k], end=" ")
+        k += 1
+    print()
+
