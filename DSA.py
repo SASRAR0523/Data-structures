@@ -638,3 +638,34 @@ for i in range(n):
         k += 1
     print()
 
+# Stack is LIFO, last in first out. Queue is FIFO, first in first out. A PriorityQueue is neither, it always hands you the smallest element first.
+# Read N numbers. Push all of them into a Stack in the given order, offer all of them into a Queue in the given order, and add all of them into a min PriorityQueue.
+# Then empty each one and print the order the values come out.
+
+import heapq
+from collections import deque
+
+n = int(input())
+arr = list(map(int, input().split()))
+
+stack = []
+queue = deque()
+pq = []
+
+for num in arr:
+    stack.append(num)
+    queue.append(num)
+    heapq.heappush(pq, num)
+
+while stack:
+    print(stack.pop(), end=" ")
+print()
+
+while queue:
+    print(queue.popleft(), end=" ")
+print()
+
+while pq:
+    print(heapq.heappop(pq), end=" ")
+print()
+
