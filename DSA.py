@@ -669,3 +669,18 @@ while pq:
     print(heapq.heappop(pq), end=" ")
 print()
 
+# Write a function to reverse a given string using a stack.
+
+n = int(input())
+arr = list(map(int, input().split()))
+
+freq = {}
+
+for i in arr:
+    if i in freq:
+        freq[i] += 1
+    else:
+        freq[i] = 1
+
+for i in freq:
+    print(str(i) + ":" + str(freq[i]))
