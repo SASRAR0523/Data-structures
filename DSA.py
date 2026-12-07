@@ -684,3 +684,16 @@ for i in arr:
 
 for i in freq:
     print(str(i) + ":" + str(freq[i]))
+
+# Implement the bubble sort algorithm to sort an array of integers in non-decreasing order. 
+
+n = int(input())
+arr = list(map(int, input().split()))
+
+for i in range(n):
+    for j in range(0, n - i - 1):
+        if arr[j] > arr[j + 1]:
+            arr[j], arr[j + 1] = arr[j + 1], arr[j]
+
+print(*arr)
+
