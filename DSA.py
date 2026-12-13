@@ -697,3 +697,17 @@ for i in range(n):
 
 print(*arr)
 
+# Implement the linear search algorithm to find the index of a target integer in an array of integers.
+
+n = int(input())
+arr = list(map(int, input().split()))
+target = int(input())
+
+index = -1
+
+for i in range(n):
+    if arr[i] == target:
+        index = i
+        break
+
+print(index)
